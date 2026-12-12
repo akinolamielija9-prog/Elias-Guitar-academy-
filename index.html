@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="Learn guitar with confidence in five months. Elias Guitar Academy — Strings of Purpose.">
+  <title>Elias Guitar Academy | Strings of Purpose</title>
+  <style>
+    :root{--ink:#11110f;--paper:#f4f0e7;--muted:#bdb7aa;--gold:#b89a5a;--gold2:#d4bd86;--line:rgba(212,189,134,.27);--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:var(--sans);line-height:1.55}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;gap:12px;align-items:center}.brand-mark{width:38px;height:38px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:19px}
+    .brand-name{font-size:13px;letter-spacing:.22em;font-weight:700}.brand-sub{font-size:9px;letter-spacing:.2em;color:var(--gold2);margin-top:2px}
+    nav{display:flex;gap:27px;font-size:12px;color:#ded8cc}nav a:hover{color:var(--gold2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#15130e;padding:12px 18px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;border:1px solid var(--gold);transition:.2s}
+    .nav-cta:hover,.btn:hover{background:var(--gold2);border-color:var(--gold2)}
+    .hero{min-height:650px;display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:24px;padding:65px 0 72px;position:relative;overflow:hidden}
+    .eyebrow{font-size:10px;letter-spacing:.28em;color:var(--gold2);text-transform:uppercase}.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(56px,8vw,98px);line-height:.93;letter-spacing:-.055em;margin:22px 0}
+    .hero h1 span{display:block;color:var(--gold2);font-style:italic}.hero-copy{max-width:440px;color:#c8c1b5;font-size:15px}
+    .hero-actions{display:flex;gap:12px;align-items:center;margin-top:30px;flex-wrap:wrap}.btn-outline{border:1px solid var(--line);padding:12px 18px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+    .hero-note{margin-top:38px;color:#918a7d;font-size:11px;letter-spacing:.08em}
+    .hero-art{min-height:470px;position:relative;display:grid;place-items:center}
+    .hero-art:before{content:"";position:absolute;width:82%;height:82%;border:1px solid var(--line);border-radius:50%;transform:rotate(-18deg)}
+    .hero-art:after{content:"";position:absolute;width:68%;height:68%;border:1px solid rgba(212,189,134,.12);border-radius:50%;transform:rotate(22deg)}
+    .guitar{position:relative;width:min(330px,75%);height:430px;transform:rotate(27deg);z-index:1}
+    .guitar-body{position:absolute;width:245px;height:285px;left:42px;bottom:0;background:linear-gradient(115deg,#8a6838,#d5b779 35%,#7c592e 68%,#c6a46b);border:7px solid #3c2b18;border-radius:48% 48% 45% 45%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.25),0 25px 45px #0009}
+    .guitar-neck{position:absolute;width:52px;height:255px;left:138px;top:0;background:linear-gradient(90deg,#3a2617,#986e3c,#3a2617);border:2px solid #24180f}
+    .guitar-head{position:absolute;top:-30px;left:125px;width:78px;height:65px;background:#4a2e1a;border:3px solid #24180f;border-radius:22px 22px 8px 8px}
+    .soundhole{position:absolute;width:74px;height:74px;border:7px solid #33251a;border-radius:50%;left:85px;top:125px;background:#211811}
+    .bridge{position:absolute;width:86px;height:13px;background:#302116;left:80px;top:238px;border-radius:3px}
+    .strings{position:absolute;top:0;bottom:0;left:160px;width:1px;background:#eadbb6;box-shadow:-5px 0 #eadbb6,-10px 0 #eadbb6,5px 0 #eadbb6,10px 0 #eadbb6;opacity:.85}
+    .art-caption{position:absolute;bottom:15px;right:0;color:#918a7d;font-family:var(--serif);font-style:italic;font-size:14px}
+    section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:34px}
+    h2{font:400 clamp(34px,5vw,54px)/1.05 var(--serif);margin:10px 0 0;letter-spacing:-.03em}.section-intro{max-width:390px;color:#aaa396;font-size:13px}
+    .program{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.program-card{border:1px solid var(--line);padding:26px;min-height:205px;background:linear-gradient(145deg,#1a1915,#121210)}
+    .num{color:var(--gold);font:italic 22px var(--serif)}.program-card h3{font:400 22px var(--serif);margin:22px 0 8px}.program-card p{color:#aaa396;font-size:13px;margin:0}
+    .courses{display:grid;grid-template-columns:1fr 1fr;gap:16px}.course{padding:30px;border:1px solid var(--line);background:#171612}.course small{color:var(--gold2);letter-spacing:.18em;text-transform:uppercase;font-size:9px}.course h3{font:400 30px var(--serif);margin:13px 0}.course p,.course li{color:#bcb5a9;font-size:13px}.course ul{padding-left:18px}
+    .purpose{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}.verse{border-left:2px solid var(--gold);padding:8px 0 8px 25px;font:italic 26px/1.4 var(--serif);color:#e5dcc8}.verse cite{display:block;font:normal 10px var(--sans);letter-spacing:.2em;color:var(--gold2);margin-top:17px}
+    .purpose-copy p{color:#bcb5a9;font-size:14px}.ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}.tick{font-size:12px;color:#e5dcc8}.tick:before{content:"—";color:var(--gold);margin-right:9px}
+    .cta-panel{padding:42px;border:1px solid var(--gold);display:flex;justify-content:space-between;align-items:center;gap:25px;background:linear-gradient(110deg,#211d14,#14130f)}.cta-panel h2{font-size:39px}.cta-panel p{color:#bcb5a9;font-size:13px;margin-bottom:0}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-details p{color:#bcb5a9;font-size:14px}.contact-details strong{display:block;color:var(--gold2);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-top:20px}
+    form{display:grid;gap:12px}input,select,textarea{width:100%;background:#1a1915;border:1px solid var(--line);padding:14px;color:var(--paper);font:13px var(--sans);border-radius:0}input:focus,select:focus,textarea:focus{outline:1px solid var(--gold)}textarea{min-height:100px;resize:vertical}form button{cursor:pointer}
+    footer{padding:25px 0;border-top:1px solid var(--line);color:#8e887d;font-size:10px;letter-spacing:.12em;display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,560px)}header{height:72px}nav{display:none}.hero{grid-template-columns:1fr;padding:55px 0 35px;gap:0}.hero-art{min-height:340px;grid-row:1}.guitar{transform:scale(.78) rotate(27deg);transform-origin:center}.art-caption{bottom:0}.hero h1{font-size:68px;margin:14px 0}.hero-copy{font-size:14px}.hero-note{margin-top:24px}.section-head{display:block}.section-intro{margin-top:18px}.program,.courses,.purpose,.contact-grid{grid-template-columns:1fr}.program-card{min-height:170px}.purpose{gap:25px}.verse{font-size:23px}.cta-panel{display:block;padding:28px}.cta-panel .btn{margin-top:22px}.ticks{grid-template-columns:1fr}footer{display:block}footer span{display:block;margin:6px 0}}
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <a class="brand" href="#home" aria-label="Elias Guitar Academy home">
+      <span class="brand-mark">♬</span><span><span class="brand-name">ELIAS GUITAR ACADEMY</span><span class="brand-sub">STRINGS OF PURPOSE</span></span>
+    </a>
+    <nav><a href="#programme">Programme</a><a href="#courses">Courses</a><a href="#about">Our purpose</a><a href="#contact">Contact</a></nav>
+    <a class="nav-cta" href="#contact">Enrol now</a>
+  </header>
+
+  <main>
+    <div class="wrap hero" id="home">
+      <div>
+        <div class="eyebrow">Play · Praise · Purpose</div>
+        <h1>Learn to <span>play</span> guitar.</h1>
+        <p class="hero-copy">A clear, guided five-month journey from your first chord to playing the songs you love — with confidence, understanding and purpose.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Start your journey</a><a class="btn-outline" href="#programme">Explore the programme</a></div>
+        <div class="hero-note">PHYSICAL CLASSES IN AKURE · ONLINE LEARNING AVAILABLE</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative guitar illustration">
+        <div class="guitar"><div class="guitar-neck"></div><div class="guitar-head"></div><div class="guitar-body"><div class="soundhole"></div><div class="bridge"></div></div><div class="strings"></div></div>
+        <div class="art-caption">Let the strings tell a story.</div>
+      </div>
+    </div>
+
+    <section id="programme"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">A practical learning path</div><h2>Five months. Real progress.</h2></div><p class="section-intro">Structured lessons designed to help beginners build strong foundations and grow into confident guitar players.</p></div>
+      <div class="program">
+        <article class="program-card"><div class="num">01</div><h3>Learn the foundations</h3><p>Get familiar with the guitar, posture, tuning, strings and the essentials of playing.</p></article>
+        <article class="program-card"><div class="num">02</div><h3>Build your technique</h3><p>Develop chord changes, rhythm, strumming patterns and finger coordination.</p></article>
+        <article class="program-card"><div class="num">03</div><h3>Play with confidence</h3><p>Apply what you learn to songs, progressions and practical worship accompaniment.</p></article>
+      </div>
+    </div></section>
+
+    <section id="courses"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Choose your direction</div><h2>Learn what moves you.</h2></div><p class="section-intro">Whether you are starting from zero or want to serve more confidently through music, there is a place to begin.</p></div>
+      <div class="courses">
+        <article class="course"><small>Course 01 · Beginner friendly</small><h3>Beginner Guitar</h3><p>Start from the basics and develop the skills to play songs independently.</p><ul><li>Guitar parts and tuning</li><li>Essential chords and transitions</li><li>Strumming and rhythm</li><li>Simple songs and practice routines</li></ul></article>
+        <article class="course"><small>Course 02 · Worship focus</small><h3>Worship Guitar</h3><p>Build musical understanding and learn to support worship with confidence.</p><ul><li>Chord progressions</li><li>Worship accompaniment</li><li>Playing by ear</li><li>Musical expression and dynamics</li></ul></article>
+      </div>
+    </div></section>
+
+    <section id="about"><div class="wrap purpose">
+      <div><div class="eyebrow">More than learning an instrument</div><h2>Play with purpose. Praise with heart.</h2></div>
+      <div class="purpose-copy"><div class="verse">“Praise Him with the sound of the trumpet; praise Him with the lute and harp.”<cite>PSALM 150:3 · NKJV</cite></div><p>At Elias Guitar Academy, we believe music can be a meaningful expression of worship. Our goal is to make guitar learning clear, practical and encouraging — helping every learner grow one step at a time.</p><div class="ticks"><span class="tick">Step-by-step lessons</span><span class="tick">Chords and techniques</span><span class="tick">Songs you love</span><span class="tick">Build confidence</span></div></div>
+    </div></section>
+
+    <section><div class="wrap"><div class="cta-panel"><div><div class="eyebrow">Your journey starts here</div><h2>Ready to pick up the guitar?</h2><p>Join the five-month programme and take your first step.</p></div><a class="btn" href="#contact">Enquire about classes</a></div></div></section>
+
+    <section id="contact"><div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Get in touch</div><h2>Let's get you started.</h2></div><p class="section-intro">Ask about class availability, online learning or physical lessons in Akure, Ondo State.</p></div>
+      <div class="contact-grid">
+        <div class="contact-details"><p>Tell us a little about what you would like to learn. We’ll help you find the right starting point.</p><strong>Call / WhatsApp</strong><p><a href="https://wa.me/2347078873005">07078873005</a></p><strong>Email</strong><p><a href="mailto:Akinolamielija9@gmail.com">Akinolamielija9@gmail.com</a></p><strong>Class options</strong><p>Physical · Akure, Ondo State<br>Online · Weekday and weekend options</p></div>
+        <form id="enrolForm">
+          <input id="name" name="name" placeholder="Your full name" required>
+          <input id="phone" name="phone" placeholder="Your phone / WhatsApp number" required>
+          <select id="course" name="course" required><option value="">Which course interests you?</option><option>Beginner Guitar</option><option>Worship Guitar</option><option>I'm not sure yet</option></select>
+          <select id="mode" name="mode"><option value="">Preferred class format</option><option>Physical — Akure</option><option>Online</option><option>Either is fine</option></select>
+          <textarea id="message" name="message" placeholder="Anything you'd like us to know?"></textarea>
+          <button class="btn" type="submit">Send enrolment enquiry</button>
+        </form>
+      </div>
+    </div></section>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> ELIAS GUITAR ACADEMY</span><span>STRINGS OF PURPOSE · PLAY. PRAISE. PURPOSE.</span></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enrolForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const course = document.getElementById('course').value;
+      const mode = document.getElementById('mode').value || 'Not specified';
+      const message = document.getElementById('message').value.trim() || 'No additional message';
+      const body = `Hello Elias Guitar Academy, I would like to make an enrolment enquiry.%0A%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ACourse: ${encodeURIComponent(course)}%0AClass format: ${encodeURIComponent(mode)}%0AMessage: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/2347078873005?text=${body}`, '_blank');
+    });
+  </script>
+</body>
+</html>
